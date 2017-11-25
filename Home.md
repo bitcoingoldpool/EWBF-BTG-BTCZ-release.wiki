@@ -6,5 +6,5 @@ NIST noted main factor that figured into its selection as it announced the final
 
  - Performance: "A couple of algorithms were wounded or eliminated by very large hardware gate area requirement – it seemed that the area they required precluded their use in too much of the potential application space." 
 
-  So equihash release memoryless computation: run recursive memoryless collision search for expanding functions. On GPU this leads to increased memory bandwidth
+  So equihash release memoryless computation: run recursive memoryless collision search for expanding functions. On new GPU 1070ti, 1080ti this leads to increased memory bandwidth.
 
