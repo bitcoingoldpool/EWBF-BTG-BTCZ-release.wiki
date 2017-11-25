@@ -1,14 +1,10 @@
-Welcome to the EWBF BitcoinGold Edition wiki!
+Welcome to my EWBF BitcoinGold-BotcoinZ Edition wiki!
 
- - research NIST Hash Function Programming competition by Jean-Philippe Aumasson with Equihash Proof-of-Work protocol as a KDF.
+ - trying research NIST Hash Function Programming competition by Jean-Philippe Aumasson with Equihash Proof-of-Work protocol as a KDF. I played with equihash algorithm for the several last week. The general point is only first global information (each hash for each index to the next layer one at a time) need to be stored in the GPU memory is the fork of collision pairs. Others can be implemented locally for different layers - thanks to Tromp and NIST for the idea.
 
-NIST noted some factors that figured into its selection as it announced the finalists:
+NIST noted main factor that figured into its selection as it announced the finalists hash_function_competition:
 
  - Performance: "A couple of algorithms were wounded or eliminated by very large hardware gate area requirement – it seemed that the area they required precluded their use in too much of the potential application space." 
 
- - Security: "We preferred to be conservative about security, and in some cases did not select algorithms with exceptional performance, largely because something about them made us 'nervous,' even though we knew of no clear attack against the full algorithm."
-
- - Analysis: "NIST eliminated several algorithms because of the extent of their second-round tweaks or because of a relative lack of reported cryptanalysis – either tended to create the suspicion that the design might not yet be fully tested and mature."
-
- - Diversity: The finalists included hashes based on different modes of operation, including the HAIFA and sponge function constructions, and with different internal structures, including ones based on AES, bitslicing, and alternating XOR with addition.
+  So equihash release memoryless computation: run recursive memoryless collision search for expanding functions: 2 to degree of n/2 + 2k + n/(k+1). On GPU this leads to increased memory bandwidth
 
